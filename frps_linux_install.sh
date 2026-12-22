@@ -12,12 +12,12 @@ Font="\033[0m"
 # fonts color
 
 # variable
-FRP_VERSION=0.70.0
+FRP_VERSION=0.72.1
 REPO=stilleshan/frps
 WORK_PATH=$(dirname $(readlink -f $0))
 FRP_NAME=frps
 FRP_PATH=/usr/local/frp
-PROXY_URL="https://ghfast.top/"
+PROXY_URL="https://ghproxy.io/"
 
 # check frps
 if [ -f "/usr/local/frp/${FRP_NAME}" ] || [ -f "/usr/local/frp/${FRP_NAME}.toml" ] || [ -f "/lib/systemd/system/${FRP_NAME}.service" ];then

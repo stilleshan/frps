@@ -20,7 +20,7 @@
 ```shell
 wget https://raw.githubusercontent.com/stilleshan/frps/master/frps_linux_install.sh && chmod +x frps_linux_install.sh && ./frps_linux_install.sh
 # 以下为国内镜像
-wget https://ghfast.top/https://raw.githubusercontent.com/stilleshan/frps/master/frps_linux_install.sh && chmod +x frps_linux_install.sh && ./frps_linux_install.sh
+wget https://ghproxy.io/https://raw.githubusercontent.com/stilleshan/frps/master/frps_linux_install.sh && chmod +x frps_linux_install.sh && ./frps_linux_install.sh
 ```
 
 使用
@@ -35,7 +35,7 @@ sudo systemctl restart frps
 ```shell
 wget https://raw.githubusercontent.com/stilleshan/frps/master/frps_linux_uninstall.sh && chmod +x frps_linux_uninstall.sh && ./frps_linux_uninstall.sh
 # 以下为国内镜像
-wget https://ghfast.top/https://raw.githubusercontent.com/stilleshan/frps/master/frps_linux_uninstall.sh && chmod +x frps_linux_uninstall.sh && ./frps_linux_uninstall.sh
+wget https://ghproxy.io/https://raw.githubusercontent.com/stilleshan/frps/master/frps_linux_uninstall.sh && chmod +x frps_linux_uninstall.sh && ./frps_linux_uninstall.sh
 ```
 
 ### 自定义一键脚本(先 fork 本仓库,在自行修改 frps.toml 文件后执行脚本.)
@@ -46,7 +46,7 @@ wget https://ghfast.top/https://raw.githubusercontent.com/stilleshan/frps/master
 - Push 仓库到 GitHub
 
 #### 修改 frps_linux_install.sh 脚本
-`FRP_VERSION=0.70.0` 可根据原版项目更新自行修改为最新版本.  
+`FRP_VERSION=0.72.1` 可根据原版项目更新自行修改为最新版本.  
 `REPO=stilleshan/frps` 由于 **fork** 到你自己的仓库,需修改`stilleshan`为你的 GitHub 账号ID.
 
 #### 执行一键脚本
@@ -81,7 +81,7 @@ sudo systemctl stop frps
 ```shell
 git clone https://github.com/stilleshan/frps
 # git clone 本仓库
-git clone https://ghfast.top/https://github.com/stilleshan/frps
+git clone https://ghproxy.io/https://github.com/stilleshan/frps
 # 国内镜像
 vi /root/frps/frps.toml
 # 配置 frps.toml 文件
